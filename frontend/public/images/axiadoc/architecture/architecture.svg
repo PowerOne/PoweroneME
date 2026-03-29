@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" fill="none" aria-hidden="true">
+  <defs>
+    <marker id="doc-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#1B4B8C"/>
+    </marker>
+  </defs>
+  <rect width="960" height="720" fill="#F8FAFC"/>
+
+  <rect x="40" y="28" width="880" height="76" rx="10" fill="#F5F7FA" stroke="#1B4B8C" stroke-width="2"/>
+  <text x="480" y="58" text-anchor="middle" fill="#0A2540" font-family="system-ui,sans-serif" font-size="15" font-weight="700">Document Ingestion</text>
+  <text x="480" y="80" text-anchor="middle" fill="#164070" font-family="system-ui,sans-serif" font-size="11">Upload &#183; Scan &#183; Email capture &#183; API &amp; bulk import</text>
+
+  <rect x="40" y="120" width="880" height="72" rx="10" fill="#E8ECF0" stroke="#1B4B8C" stroke-width="2"/>
+  <text x="480" y="150" text-anchor="middle" fill="#0A2540" font-family="system-ui,sans-serif" font-size="15" font-weight="700">AI Classification &amp; OCR Engine</text>
+  <text x="480" y="172" text-anchor="middle" fill="#164070" font-family="system-ui,sans-serif" font-size="11">Document type detection &#183; Layout &amp; text extraction &#183; Confidence scoring</text>
+
+  <rect x="40" y="208" width="880" height="72" rx="10" fill="#FFFFFF" stroke="#1B4B8C" stroke-width="1.75"/>
+  <text x="480" y="238" text-anchor="middle" fill="#0A2540" font-family="system-ui,sans-serif" font-size="15" font-weight="700">Metadata Extraction &amp; Indexing</text>
+  <text x="480" y="260" text-anchor="middle" fill="#164070" font-family="system-ui,sans-serif" font-size="11">Entities, key-values, taxonomies &#183; Full-text &amp; semantic index</text>
+
+  <rect x="40" y="296" width="880" height="72" rx="10" fill="#E8ECF0" stroke="#1B4B8C" stroke-width="2"/>
+  <text x="480" y="326" text-anchor="middle" fill="#0A2540" font-family="system-ui,sans-serif" font-size="15" font-weight="700">Workflow Automation Layer</text>
+  <text x="480" y="348" text-anchor="middle" fill="#164070" font-family="system-ui,sans-serif" font-size="11">Routing &#183; Approvals &#183; SLAs &#183; Compliance checkpoints</text>
+
+  <rect x="40" y="384" width="880" height="72" rx="10" fill="#F5F7FA" stroke="#1B4B8C" stroke-width="2"/>
+  <text x="480" y="414" text-anchor="middle" fill="#0A2540" font-family="system-ui,sans-serif" font-size="15" font-weight="700">Document Repository &amp; Version Control</text>
+  <text x="480" y="436" text-anchor="middle" fill="#164070" font-family="system-ui,sans-serif" font-size="11">Secure storage &#183; Version history &#183; Legal hold &amp; retention</text>
+
+  <rect x="40" y="472" width="880" height="88" rx="10" fill="#FFFFFF" stroke="#1B4B8C" stroke-width="1.75"/>
+  <text x="480" y="502" text-anchor="middle" fill="#0A2540" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Integration Layer</text>
+  <text x="480" y="526" text-anchor="middle" fill="#164070" font-family="system-ui,sans-serif" font-size="10.5">ERP &#183; ECM &#183; CRM &#183; Microsoft 365 / SharePoint &#183; Amazon S3 &amp; object storage</text>
+  <text x="480" y="546" text-anchor="middle" fill="#164070" font-family="system-ui,sans-serif" font-size="10.5">Bi-directional sync, webhooks, and governed export</text>
+
+  <rect x="40" y="580" width="880" height="72" rx="10" fill="#E8ECF0" stroke="#1B4B8C" stroke-width="2"/>
+  <text x="480" y="610" text-anchor="middle" fill="#0A2540" font-family="system-ui,sans-serif" font-size="15" font-weight="700">Dashboards &amp; Reporting</text>
+  <text x="480" y="632" text-anchor="middle" fill="#164070" font-family="system-ui,sans-serif" font-size="11">Throughput, backlog, accuracy KPIs &#183; Audit &amp; compliance exports</text>
+
+  <path d="M480 104 V116" stroke="#1B4B8C" stroke-width="1.75" fill="none" marker-end="url(#doc-arrow)"/>
+  <path d="M480 192 V204" stroke="#1B4B8C" stroke-width="1.75" fill="none" marker-end="url(#doc-arrow)"/>
+  <path d="M480 280 V292" stroke="#1B4B8C" stroke-width="1.75" fill="none" marker-end="url(#doc-arrow)"/>
+  <path d="M480 368 V380" stroke="#1B4B8C" stroke-width="1.75" fill="none" marker-end="url(#doc-arrow)"/>
+  <path d="M480 456 V468" stroke="#1B4B8C" stroke-width="1.75" fill="none" marker-end="url(#doc-arrow)"/>
+  <path d="M480 560 V574" stroke="#1B4B8C" stroke-width="1.75" fill="none" marker-end="url(#doc-arrow)"/>
+</svg>

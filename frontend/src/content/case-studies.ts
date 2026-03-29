@@ -14,60 +14,58 @@ export type CaseStudy = {
 export const caseStudies: readonly CaseStudy[] = [
   {
     slug: "government-asset-audit",
-    client: "Government Entity",
-    title: "Government Asset Audit with AxiaEAM",
+    client: "Government entity",
+    title: "Government Asset Audit",
     summary:
-      "Automated asset tracking and verification workflows with mobile capture and real-time visibility.",
-    tags: ["Government", "AxiaEAM", "Asset Audit", "Compliance"],
+      "A government entity implemented AxiaEAM to automate asset tracking and verification, achieving measurable gains in audit speed, visibility, and compliance reporting.",
+    tags: ["Government", "AxiaEAM", "Asset audit", "Compliance"],
     challenge:
-      "Asset audit processes were heavily manual, time-consuming, and difficult to track consistently across departments and locations.",
+      "Manual asset audits were slow, error-prone, and difficult to reconcile across departments—limiting visibility and compliance confidence.",
     approach: [
-      "Implemented AxiaEAM for barcode and RFID-enabled asset verification",
-      "Digitized field audit workflows with mobile-first execution",
-      "Integrated audit records with centralized reporting workflows",
-      "Established standardized verification and compliance checkpoints"
+      "Deployed AxiaEAM for mobile asset tracking and barcode/RFID identification",
+      "Standardized audit and verification workflows with digital evidence capture",
+      "Connected asset status and location data to reporting processes",
+      "Aligned roles and approvals to governance requirements"
     ],
     implementation: [
-      "Configured asset lifecycle structures and mobile audit templates",
-      "Enabled scan-driven verification and real-time status updates",
-      "Applied role-based workflows for auditors and supervisors",
-      "Activated dashboards for audit progress and exception tracking"
+      "Configured asset register structures and mobile audit experiences",
+      "Enabled real-time dashboards for audit progress and exceptions",
+      "Integrated with existing enterprise systems where required",
+      "Trained teams on scan-driven verification and exception handling"
     ],
     outcomes: [
       { metric: "Manual audit time", detail: "95% reduction in manual audit time" },
-      { metric: "Asset visibility", detail: "Real-time visibility of asset locations" },
-      { metric: "Compliance", detail: "Improved compliance and reporting readiness" },
-      { metric: "Data quality", detail: "Higher consistency in asset verification records" }
-    ],
-    quote:
-      "The shift to digital verification significantly improved control and speed across the entire audit cycle."
+      { metric: "Visibility", detail: "Real-time visibility of asset locations" },
+      { metric: "Compliance", detail: "Improved compliance and reporting" },
+      { metric: "Accuracy", detail: "More consistent asset verification records" }
+    ]
   },
   {
     slug: "logistics-warehouse-automation",
-    client: "Logistics Provider",
-    title: "Logistics Warehouse Automation with AxiaWMS",
+    client: "Logistics provider",
+    title: "Logistics Warehouse Automation",
     summary:
-      "Deployed mobile warehouse workflows for receiving, picking, packing, and dispatch with real-time stock visibility.",
-    tags: ["Logistics", "AxiaWMS", "Warehouse Mobility", "Inventory"],
+      "A logistics provider deployed AxiaWMS, resulting in faster warehouse execution, fewer stock issues, and improved delivery accuracy.",
+    tags: ["Logistics", "AxiaWMS", "Warehouse", "Inventory"],
     challenge:
-      "Warehouse operations experienced slow picking and packing, stock discrepancies, and limited visibility into execution performance.",
+      "Warehouse operations struggled with manual processes, picking/packing delays, and inventory discrepancies that impacted fulfillment performance.",
     approach: [
-      "Implemented AxiaWMS mobile-first warehouse execution workflows",
-      "Enabled barcode and RFID scanning for transaction accuracy",
-      "Integrated stock and movement data with enterprise systems",
-      "Automated delivery and dispatch workflow stages"
+      "Implemented AxiaWMS for mobile-first receiving, putaway, picking, packing, and dispatch",
+      "Used barcode/RFID-driven operations to improve transaction accuracy",
+      "Integrated stock movements with ERP and logistics systems",
+      "Introduced task management and cycle counting discipline"
     ],
     implementation: [
-      "Configured receiving, putaway, picking, packing, and dispatch process templates",
-      "Rolled out mobile devices and scanning operations across warehouse teams",
-      "Set up real-time inventory monitoring and exception tracking",
-      "Provided operational dashboards for warehouse and delivery supervisors"
+      "Rolled out the mobile WMS app across warehouse teams",
+      "Configured operational templates aligned to the fulfillment model",
+      "Delivered real-time stock visibility dashboards for supervisors",
+      "Established exception workflows for inventory variances"
     ],
     outcomes: [
       { metric: "Picking and packing", detail: "40% faster picking and packing" },
-      { metric: "Stock control", detail: "Reduced stock discrepancies" },
-      { metric: "Delivery quality", detail: "Improved delivery accuracy" },
-      { metric: "Operational visibility", detail: "Real-time warehouse and stock tracking" }
+      { metric: "Stock discrepancies", detail: "Reduced stock discrepancies" },
+      { metric: "Delivery accuracy", detail: "Improved delivery accuracy" },
+      { metric: "Visibility", detail: "Real-time inventory visibility" }
     ]
   }
 ] as const;

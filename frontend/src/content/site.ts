@@ -3,7 +3,7 @@ import { routes } from "@/lib/routes";
 export const siteConfig = {
   name: "PowerOneME",
   description:
-    "Systems integration partner for enterprise mobility, data collection, and AI-driven automation across the Middle East.",
+    "Systems integration for enterprise mobility applications, enterprise data collection, and AI-driven automation—serving enterprises across the Middle East with mobility platforms, data management, and digital transformation solutions.",
   contact: {
     email: "info@poweroneme.com",
     phone: "+971 (placeholder)",

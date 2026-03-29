@@ -13,6 +13,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/services/enterprise-data-management",
     "/services/enterprise-auditing-compliance",
     "/solutions",
+    "/solutions/axia-eam",
+    "/solutions/axia-wms",
+    "/solutions/axia-doc",
+    "/solutions/axia-b2b",
+    "/solutions/axia-school",
+    "/solutions/axia-carboniq",
     "/technologies",
     "/clients-case-studies",
     "/contact"

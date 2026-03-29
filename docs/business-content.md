@@ -43,6 +43,108 @@ Becoming the leading provider of enterprise mobility, data collection, and AI-dr
 - Compliance tracking  
 - Automated audit workflows  
 
+### **Services portfolio (website — canonical with `frontend/src/content/services-page.ts`)**
+
+This block is the authoritative copy for the **Services** page (`/services`). It extends section 4 with implementation and delivery offerings.
+
+#### **Page headline**
+Our Services  
+
+#### **Hero supporting line**
+Implementation, integration, and ongoing support that modernize how you manage assets, warehouses, documents, and field operations—with measurable gains in visibility and control.  
+
+#### **Introduction (centered on page)**
+We help organizations modernize, digitize, and optimize their operations through integrated technology solutions. From enterprise asset management to warehouse automation and document workflows, we deliver systems that improve visibility, accuracy, and control across your entire business.  
+
+#### **Enterprise Asset Management (EAM)**
+**Description:** We support organizations in gaining full control over their physical assets throughout their lifecycle.  
+
+**Capabilities:**
+- EAM/CMMS implementation and configuration  
+- Asset lifecycle planning and optimization  
+- Preventive and predictive maintenance setup  
+- Mobile maintenance solutions for field teams  
+- Integration with ERP, procurement, and finance systems  
+
+#### **Fixed Asset Tagging & FAR Development**
+**Description:** Accurate asset data is the foundation of strong financial and operational control.  
+
+**Capabilities:**
+- On-site asset tagging (Barcode, QR, RFID)  
+- Comprehensive fixed asset data collection  
+- Fixed Asset Register (FAR) creation and cleanup  
+- Asset verification and reconciliation  
+- Depreciation alignment with accounting standards  
+
+#### **Warehouse Data Collection & Automation**
+**Description:** We help warehouses move from manual processes to real-time, data-driven operations.  
+
+**Capabilities:**
+- Warehouse process mapping and optimization  
+- Mobile scanning and data capture solutions  
+- RFID portals and automated inventory tracking  
+- Cycle count automation and accuracy improvement  
+- Integration with WMS, ERP, and logistics systems  
+
+#### **Document & Workflow Management**
+**Description:** Transform paper-heavy processes into efficient, digital workflows.  
+
+**Capabilities:**
+- DMS/ECM implementation  
+- Digital forms and e-signature solutions  
+- Workflow automation for approvals and compliance  
+- Records digitization, indexing, and secure archival  
+- Policy, SOP, and compliance document control  
+
+#### **Systems Integration & Data Intelligence**
+**Description:** We connect your systems so your data works together — not in silos.  
+
+**Capabilities:**
+- ERP–EAM–WMS integration  
+- API development and middleware solutions  
+- Master Data Management (MDM)  
+- Data cleansing and standardization  
+- Dashboards and analytics for operational insights  
+
+#### **Field Operations & Maintenance Solutions**
+**Description:** Empower field teams with tools that improve productivity and service quality.  
+
+**Capabilities:**
+- Mobile work order management  
+- Offline data capture for remote sites  
+- Technician routing and scheduling  
+- Condition monitoring and IoT sensor integration  
+
+#### **Governance, Risk & Compliance (GRC)**
+**Description:** Strengthen internal controls and meet regulatory requirements with confidence.  
+
+**Capabilities:**
+- Fixed-asset compliance audits  
+- IT asset management (ITAM)  
+- Security and access control assessments  
+- Audit-ready documentation and reporting  
+
+#### **Managed Services & Ongoing Support**
+**Description:** We stay with you beyond implementation to ensure long-term success.  
+
+**Capabilities:**
+- Continuous asset data updates and tagging  
+- Warehouse device and scanning workflow support  
+- DMS administration and workflow updates  
+- System monitoring, helpdesk, and technical support  
+
+#### **Why Choose Us**
+**Lead:** PowerOneME combines systems integration depth with practical delivery experience across asset-heavy and regulated environments.  
+
+- Deep expertise across EAM, WMS, ECM, and integration  
+- Proven methodologies for data accuracy and operational efficiency  
+- Industry-specific experience across manufacturing, logistics, healthcare, government, and more  
+- Commitment to delivering measurable improvements in visibility, control, and productivity  
+
+#### **Calls to action (Services page)**
+- **Hero:** Talk to an Expert (primary)  
+- **Footer:** Ready to transform your operations? Request a demo today. (primary: Request a Demo)  
+
 ---
 
 # **5. Software Products**
@@ -280,6 +382,46 @@ A modern school management system with AI-driven performance analytics, attendan
 
 ---
 
+## **AxiaCarbonIQ – Sustainability & Emissions Intelligence**
+
+### **Value Proposition**
+An enterprise platform for consolidating operational and supply-chain emissions data into governed, audit-ready sustainability reporting and leadership-grade insight.
+
+### **Key Features**
+- Emissions data capture and structured estimation workflows  
+- ESG and sustainability dashboards with drill-down visibility  
+- Integration with ERP, EAM, and operational data sources  
+- Baseline, target, and scenario tracking for improvement programs  
+
+### **Modules / Functional Areas**
+- Emissions Inventory  
+- Data Quality & Governance  
+- Reporting & Disclosure Readiness  
+- Dashboards & Analytics  
+- Integration Hub  
+
+### **Benefits**
+- Faster, more consistent sustainability reporting  
+- Stronger data confidence for compliance and assurance  
+- Clear visibility for executives and program owners  
+
+### **Integrations**
+- ERP and enterprise data platforms  
+- EAM / asset and energy-related sources  
+- Document and evidence repositories  
+
+### **Pain Points Solved**
+- Fragmented emissions spreadsheets and manual roll-ups  
+- Slow reporting cycles and weak audit trails  
+- Limited visibility across sites, assets, and suppliers  
+
+### **CTAs**
+- Request Demo  
+- Download Brochure  
+- Talk to an Expert  
+
+---
+
 # **6. Industries Served**
 - Government and public sector  
 - Logistics and supply chain  
@@ -295,6 +437,7 @@ A modern school management system with AI-driven performance analytics, attendan
 - AI-powered document management  
 - B2B ordering and delivery management  
 - School management and performance analytics  
+- Sustainability and emissions intelligence with AxiaCarbonIQ  
 
 ---
 
@@ -324,9 +467,9 @@ A logistics provider deployed AxiaWMS, resulting in:
 ---
 
 # **10. Contact Information**
-- **Location:** Abu Dhabi, UAE  
+- **Location:** Abu Dhabi,Dubai,Sharjah UAE  
 - **Email:** info@poweroneme.com  
-- **Phone:** +971 (placeholder)  
+- **Phone:** +971 (050 8481710)  
 - **Primary CTA:** Request a Demo  
 
 ---

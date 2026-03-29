@@ -1,6 +1,6 @@
 export const technologiesContent = {
   intro:
-    "PowerOneME solutions are built on proven enterprise technologies that combine mobility, scanning, IoT-style proximity, and AI-enabled automation.",
+    "PowerOneME builds on a focused technology stack that supports enterprise mobility, data collection, and AI-driven automation—aligned to the way modern organizations operate in the field, warehouse, and office.",
   categories: [
     {
       title: "Core technologies",
@@ -17,20 +17,21 @@ export const technologiesContent = {
       items: [
         "Real-time synchronization with ERP, EAM, WMS, and backend systems",
         "End-to-end integration across field, warehouse, and enterprise applications",
-        "Centralized data transformation and quality controls",
-        "Interoperability with cloud or on-premise deployment models"
+        "Cloud or on-premise deployment options where required",
+        "Interoperability with leading enterprise platforms and device ecosystems"
       ]
     },
     {
       title: "Software product ecosystem",
       items: [
-        "AxiaEAM - Enterprise Fixed Asset Management",
-        "AxiaDoc - AI-Powered Document Management",
-        "AxiaWMS - Warehouse Mobility and Inventory Management",
-        "AxiaB2B - B2B Ordering and Delivery Management",
-        "AxiaSchool - AI-Enabled School Management Platform"
+        "AxiaEAM – Enterprise Fixed Asset Management",
+        "AxiaDoc – AI-Powered Document Management",
+        "AxiaWMS – Warehouse Mobility & Inventory Management",
+        "AxiaB2B – B2B Ordering & Delivery Management",
+        "AxiaSchool – AI-Enabled School Management Platform",
+        "AxiaCarbonIQ – Sustainability & Emissions Intelligence"
       ]
     }
   ],
-  note: "Each solution is designed for enterprise reliability, operational accuracy, and scalable decision support."
+  note: "Brand tone is professional, technical, and enterprise-focused. Visual style is clean and minimalistic—conveying trust, innovation, and technology."
 } as const;

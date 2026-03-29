@@ -1,10 +1,10 @@
 export const contactContent = {
-  officeHeading: "Abu Dhabi office",
+  officeHeading: "Contact information",
   intro:
-    "Tell us about your mobility, data collection, or automation goals. Our team will respond with practical next steps tailored to your operational environment.",
+    "Location: Abu Dhabi, UAE. Primary CTA: Request a Demo. Tell us which Axia product or service area you want to explore, and we will respond with next steps.",
   responseTime: "We typically respond within one business day.",
   formNote:
-    "Use the form to request a demo for AxiaEAM, AxiaDoc, AxiaWMS, AxiaB2B, or AxiaSchool.",
+    "You can request a demo, ask for a brochure, or speak with an expert—all through the form below.",
   privacyNote:
     "Information you submit is used only to respond to your inquiry and to support follow-up related to PowerOneME services."
 } as const;
@@ -18,7 +18,7 @@ export const contactFormLabels = {
   companyPlaceholder: "Organization name",
   message: "How can we help?",
   messagePlaceholder:
-    "Briefly describe your goals, systems, and timeline (optional but helpful).",
+    "e.g. Request a demo for AxiaWMS, download brochure for AxiaEAM, or describe your integration needs.",
   submit: "Request a Demo",
   submitting: "Sending…",
   success: "Thank you—your message was received. We will be in touch shortly.",

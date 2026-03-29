@@ -8,7 +8,7 @@ import Link from "next/link";
 
 export const metadata = makeMetadata(
   "Enterprise Data Collection",
-  "Mobile data capture using barcode, RFID, BLE, and field mobility workflows integrated with enterprise systems.",
+  "Mobile data capture using barcode, RFID, and BLE; field mobility for inspections, audits, and maintenance; real-time sync with ERP, EAM, WMS, and backend systems.",
   "/services/enterprise-data-collection",
   "/og/services-og.jpg"
 );

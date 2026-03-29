@@ -8,5 +8,5 @@ type SectionHeadingProps = {
 
 export function SectionHeading({ children, className = "", as: Tag = "h2" }: SectionHeadingProps) {
   const base = Tag === "h2" ? "text-2xl font-semibold tracking-tight" : "text-xl font-semibold";
-  return <Tag className={`${base} text-slate-900 ${className}`}>{children}</Tag>;
+  return <Tag className={`${base} text-brand-900 ${className}`}>{children}</Tag>;
 }

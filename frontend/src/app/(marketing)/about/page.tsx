@@ -49,6 +49,23 @@ export default function AboutPage() {
           </ul>
         </Container>
       </section>
+
+      <section className="border-t border-slate-100 bg-brand-50 py-16">
+        <Container>
+          <SectionHeading className="mb-4">{aboutContent.targetAudience.heading}</SectionHeading>
+          <p className="mb-6 max-w-3xl text-slate-700 leading-relaxed">{aboutContent.targetAudience.intro}</p>
+          <ul className="max-w-3xl space-y-3 text-slate-700">
+            {aboutContent.targetAudience.items.map((item) => (
+              <li key={item} className="flex gap-2">
+                <span className="text-brand-600" aria-hidden>
+                  ·
+                </span>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </Container>
+      </section>
     </>
   );
 }

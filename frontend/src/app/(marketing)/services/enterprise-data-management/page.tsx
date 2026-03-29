@@ -8,7 +8,7 @@ import Link from "next/link";
 
 export const metadata = makeMetadata(
   "Enterprise Data Management",
-  "Data integration, governance, data quality and MDM, and analytics enablement for trusted enterprise reporting.",
+  "Data integration and transformation, master data management, data quality improvement, and centralized data governance.",
   "/services/enterprise-data-management",
   "/og/services-og.jpg"
 );
