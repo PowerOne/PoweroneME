@@ -15,7 +15,18 @@ export function Footer() {
         <p className="mt-3 font-medium text-slate-800">{siteConfig.name}</p>
         <p className="mt-2">{siteConfig.description}</p>
         <p className="mt-4">
-          {siteConfig.contact.location} | {siteConfig.contact.email} | {siteConfig.contact.phone}
+          {siteConfig.contact.location} |{" "}
+          <a href={`mailto:${siteConfig.contact.email}`} className="text-slate-600 hover:text-brand-700">
+            {siteConfig.contact.email}
+          </a>{" "}
+          |{" "}
+          <a href={siteConfig.contact.phonePrimary.telHref} className="text-slate-600 hover:text-brand-700">
+            {siteConfig.contact.phonePrimary.display}
+          </a>{" "}
+          |{" "}
+          <a href={siteConfig.contact.phoneSecondary.telHref} className="text-slate-600 hover:text-brand-700">
+            {siteConfig.contact.phoneSecondary.display}
+          </a>
         </p>
       </div>
     </footer>

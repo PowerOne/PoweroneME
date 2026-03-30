@@ -5,8 +5,15 @@ export const siteConfig = {
   description:
     "Systems integration for enterprise mobility applications, enterprise data collection, and AI-driven automation—serving enterprises across the Middle East with mobility platforms, data management, and digital transformation solutions.",
   contact: {
-    email: "info@poweroneme.com",
-    phone: "+971 (placeholder)",
+    email: "sales@poweroneme.com",
+    phonePrimary: {
+      display: "+971 50 306 0961",
+      telHref: "tel:+971503060961"
+    },
+    phoneSecondary: {
+      display: "+971 50 848 1710",
+      telHref: "tel:+971508481710"
+    },
     location: "Abu Dhabi, UAE"
   },
   nav: [

@@ -468,8 +468,9 @@ A logistics provider deployed AxiaWMS, resulting in:
 
 # **10. Contact Information**
 - **Location:** Abu Dhabi,Dubai,Sharjah UAE  
-- **Email:** info@poweroneme.com  
-- **Phone:** +971 (050 8481710)  
+- **Email:** sales@poweroneme.com  
+- **Phone (Primary):** +971 50 306 0961  
+- **Phone (Secondary):** +971 50 848 1710  
 - **Primary CTA:** Request a Demo  
 
 ---

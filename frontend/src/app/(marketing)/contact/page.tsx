@@ -29,8 +29,13 @@ export default function ContactPage() {
                 </a>
               </p>
               <p>
-                <a href={`tel:${siteConfig.contact.phone.replace(/\s/g, "")}`} className="text-brand-600 hover:text-brand-700">
-                  {siteConfig.contact.phone}
+                <a href={siteConfig.contact.phonePrimary.telHref} className="text-brand-600 hover:text-brand-700">
+                  {siteConfig.contact.phonePrimary.display}
+                </a>
+              </p>
+              <p>
+                <a href={siteConfig.contact.phoneSecondary.telHref} className="text-brand-600 hover:text-brand-700">
+                  {siteConfig.contact.phoneSecondary.display}
                 </a>
               </p>
             </div>
